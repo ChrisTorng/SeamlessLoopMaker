@@ -1,5 +1,9 @@
 # SeamlessLoopMaker
 
+![Project preview](docs/project-preview.webp)
+
+Actual CLI run and timeline preview with a generated silent animation.
+
 Turn short videos into seamless loops, especially animated projection backgrounds. Preserves the source span where possible, trims only as needed, and verifies the encoded seam using visual and motion metrics. Audio is crossfaded by default (qsin); video uses linear blending.
 
 ## Requirements
